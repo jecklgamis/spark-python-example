@@ -1,4 +1,4 @@
 pyspark==4.2.0
-pyarrow==25.0.1
+pyarrow==26.0.1
 grpcio==1.83.1
 grpcio-status==1.83.1
